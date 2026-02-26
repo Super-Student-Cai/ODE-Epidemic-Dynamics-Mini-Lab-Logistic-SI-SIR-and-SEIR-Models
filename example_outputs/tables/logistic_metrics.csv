@@ -1,0 +1,4 @@
+"model","R0","mass_error_max","r","K","scenario_id"
+"logistic",NA,985.525517899911,0.2,1000,1
+"logistic",NA,989.999998626607,0.5,1000,2
+"logistic",NA,989.999999999999,1,1000,3

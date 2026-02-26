@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ODE Epidemic Dynamics Mini-Lab: Logistic, SI, SIR, and SEIR Models"
+type: software
+authors:
+  - family-names: Cai
+    given-names: Zhiqing
+    alias: Super-Student-Cai
+version: 0.1.0
+date-released: 2026-02-26
+license: MIT
+repository-code: "https://github.com/Super-Student-Cai/ODE-Epidemic-Dynamics-Mini-Lab-Logistic-SI-SIR-and-SEIR-Models"
+keywords:
+  - epidemic modeling
+  - ordinary differential equations
+  - SIR model
+  - SEIR model
+  - basic reproduction number (R₀)
+  - parameter sweep
+  - mechanistic modeling
+  - teaching tool
